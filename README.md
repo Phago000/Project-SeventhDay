@@ -2,6 +2,7 @@
 
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-v4.37.0-blue.svg)](https://lean-lang.org/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25510995.svg)](https://doi.org/10.5281/zenodo.25510995)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Phago000/Project-SeventhDay/blob/main/colab/Project_SeventhDay_Independent_Verify.ipynb)
 
 A Lean 4.37.0 / Mathlib4 formalization of proper-class first-order set-theoretic naming (`RayoV`), an externally levelled first-order truth-jump hierarchy (`MirrorHier` / `mirrorHallNumber`), full second-order Morse–Kelley naming (`RayoMK`), an externally levelled second-order MK truth ladder (`MKHier`), definable set-universe-chain domination (`InternalUniverseChainMKDiag`), and the diagonal flagship number `seventhDayNumber` — all with **zero large-cardinal assumptions**.
