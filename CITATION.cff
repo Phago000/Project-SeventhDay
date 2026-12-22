@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Project SeventhDay: Lean 4 Formalization of Proper-Class Rayo and Second-Order MK Truth-Jump Hierarchies"
+message: "If you reference this formalization, please cite it using the metadata from this file."
+type: software
+authors:
+  - name: "Phago000"
+repository-code: "https://github.com/Phago000/Project-SeventhDay"
+license: "Apache-2.0"
+version: "0.1.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - mathlib4
+  - formal-verification
+  - set-theory
+  - morse-kelley
+  - second-order-logic
+  - googology

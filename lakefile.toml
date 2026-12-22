@@ -1,0 +1,21 @@
+name = "SeventhDay"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["SeventhDay"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+# The frozen `UniverseSatExistence` checkpoint predates this linter; keep the
+# final build warning-free without editing any frozen module.
+linter.flexible = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "SeventhDay"
