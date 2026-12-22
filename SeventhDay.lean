@@ -36,3 +36,4 @@ public import SeventhDay.UniverseChainTop
 public import SeventhDay.UniverseChainNames
 public import SeventhDay.UniverseChainDomination
 public import SeventhDay.SeventhDayNumber
+public import SeventhDay.InternalUniverseChain
